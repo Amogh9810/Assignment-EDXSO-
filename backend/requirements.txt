@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+httpx
+feedparser
+trafilatura
+python-dotenv
+python-multipart
+pdfplumber
+openpyxl
+tzdata

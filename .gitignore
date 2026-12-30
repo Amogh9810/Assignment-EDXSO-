@@ -1,0 +1,6 @@
+.env
+signal.db
+node_modules/
+.next/
+venv/
+__pycache__/
