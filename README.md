@@ -4,6 +4,26 @@ Enter a company and its website. Signal Stack researches it, interviews the foun
 
 Built for the EDXSO AI Engineer Intern Assignment 1.
 
+## Screenshots
+
+### Company profile
+![Company profile](evidence/01-profile.png)
+
+### Adaptive interview
+![Adaptive interview](evidence/02-interview.png)
+
+### Sources
+![Sources](evidence/03-sources.png)
+
+### Intelligence feed
+![Intelligence feed](evidence/04-feed.png)
+
+### Monday Brief
+![Monday Brief](evidence/05-brief.png)
+
+### Source reassessment
+![Source reassessment](evidence/06-reassessment.png)
+
 ## Features
 - Website research with verified facts separated from assumptions
 - 10-question interview, one topic each, using earlier answers; skip and edit supported
