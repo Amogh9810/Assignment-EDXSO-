@@ -24,6 +24,21 @@ Built for the EDXSO AI Engineer Intern Assignment 1.
 ### Source reassessment
 ![Source reassessment](evidence/06-reassessment.png)
 
+
+<table>
+  <tr>
+    <td><a href="evidence/ss1.png"><img src="evidence/ss1.png" alt="Screenshot 1" width="100%"></a></td>
+    <td><a href="evidence/ss2.png"><img src="evidence/ss2.png" alt="Screenshot 2" width="100%"></a></td>
+    <td><a href="evidence/ss3.png"><img src="evidence/ss3.png" alt="Screenshot 3" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td><a href="evidence/ss4.png"><img src="evidence/ss4.png" alt="Screenshot 4" width="100%"></a></td>
+    <td><a href="evidence/ss5.png"><img src="evidence/ss5.png" alt="Screenshot 5" width="100%"></a></td>
+  </tr>
+</table>
+
+Click any image to view it full size.
+
 ## Features
 - Website research with verified facts separated from assumptions
 - 10-question interview, one topic each, using earlier answers; skip and edit supported
