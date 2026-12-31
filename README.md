@@ -3,6 +3,7 @@
 Enter a company and its website. Signal Stack researches it, interviews the founder with 10 adaptive questions, suggests sources, monitors the approved ones and produces a Monday Morning Brief.
 
 Built for the EDXSO AI Engineer Intern Assignment 1.
+- [Watch the demo video](https://drive.google.com/file/d/1dOiXq8OtIrVku4S61rJoWM3rvyxdBIiC/view?usp=sharing)
 
 ## Screenshots
 
