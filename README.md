@@ -33,11 +33,14 @@ Built for the EDXSO AI Engineer Intern Assignment 1.
   </tr>
   <tr>
     <td><a href="evidence/ss4.png"><img src="evidence/ss4.png" alt="Screenshot 4" width="100%"></a></td>
-    <td><a href="evidence/ss5.png"><img src="evidence/ss5.png" alt="Screenshot 5" width="100%"></a></td>
   </tr>
 </table>
 
 Click any image to view it full size.
+
+- [Watch the demo video](https://drive.google.com/file/d/1dOiXq8OtIrVku4S61rJoWM3rvyxdBIiC/view?usp=sharing)
+
+
 
 ## Features
 - Website research with verified facts separated from assumptions
